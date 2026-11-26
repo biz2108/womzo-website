@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Womzo — Your collection, your choice.</title>
+<meta name="description" content="Womzo is a free, open-source, self-hosted webcam viewer for Docker. Create your own collection of webcams and supported video streams.">
+<meta name="theme-color" content="#101820">
+<link rel="canonical" href="https://womzo.org/">
+<link rel="icon" type="image/svg+xml" href="womzo-icon.svg">
+<style>
+:root{color-scheme:dark;--bg:#101820;--panel:#182631;--accent:#85c7ff;--text:#edf2f5;--muted:#b5c5d0;--line:#344754}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main,footer,header{max-width:1080px;margin:auto;padding:0 24px}a{color:var(--accent);text-underline-offset:4px}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}header{display:flex;align-items:center;justify-content:space-between;padding-top:24px;gap:16px}.brand{display:flex;align-items:center;gap:10px;font-weight:750;font-size:21px;color:var(--text);text-decoration:none}.brand img{width:36px;height:36px}.hero{text-align:center;padding:64px 0 36px}.hero img{width:88px;height:88px}h1{font-size:clamp(44px,8vw,76px);line-height:1.05;letter-spacing:-.055em;margin:12px 0}h2{font-size:clamp(24px,4vw,34px);line-height:1.2;letter-spacing:-.025em;margin:0 0 16px}h3{margin:0 0 8px;font-size:19px}.tagline{font-size:clamp(20px,3vw,28px);color:var(--accent);margin:12px 0}.intro{max-width:680px;margin:18px auto;color:var(--muted);font-size:18px}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px 0}.button{display:inline-block;padding:11px 20px;border:1px solid var(--accent);border-radius:8px;text-decoration:none;font-weight:650}.primary{background:var(--accent);color:var(--bg)}.button:hover{filter:brightness(1.1)}.meta{color:var(--muted);font-size:14px}section{padding:36px 0;border-bottom:1px solid var(--line)}figure{margin:0}figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}figcaption{font-size:14px;color:var(--muted);margin-top:10px}.screens{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:24px;align-items:start;margin-top:24px}.mobile img{max-width:310px;margin:auto}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px}.feature p{color:var(--muted);margin:0}.note{font-size:14px;color:var(--muted);margin-bottom:0}.install{text-align:center}.install p{max-width:650px;margin:12px auto;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:14px;padding-top:28px;padding-bottom:36px}footer p{margin:8px 0}@media(max-width:680px){main,footer,header{padding-left:18px;padding-right:18px}.hero{padding-top:42px}.screens,.features{grid-template-columns:1fr}.screens{gap:24px}section{padding:28px 0}}
+.header-links{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:flex-end}.coffee{display:inline-block;background:#253442;border:1px solid #425363;border-radius:7px;padding:6px 12px;color:#e5d3a0;text-decoration:none;font-size:14px;white-space:nowrap}.coffee:hover{background:#344754}@media(max-width:420px){header{gap:8px;flex-wrap:wrap}.header-links{gap:9px}.coffee{padding:5px 8px;font-size:13px}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="./"><img src="womzo-icon.svg" alt="">Womzo</a><nav class="header-links" aria-label="Site links"><a href="https://github.com/biz2108/womzo">GitHub</a><a class="coffee" href="https://ko-fi.com/sjbprojects">☕ Buy me a coffee</a></nav></header>
+<main>
+<div class="hero">
+<img src="womzo-icon.svg" alt="">
+<h1>Womzo</h1>
+<p class="tagline">Your collection, your choice.</p>
+<p class="intro">Bring your favourite webcams and supported video streams together in one place. A lightweight, open-source viewer that runs on your own server.</p>
+<div class="actions"><a class="button primary" href="https://github.com/biz2108/womzo#installation">Get started</a><a class="button" href="https://github.com/biz2108/womzo">View on GitHub</a></div>
+<p class="meta">Free &amp; open source &middot; Docker &middot; AMD64 and ARM64</p>
+</div>
+<section aria-label="Desktop viewer">
+<figure><a href="desktop-viewer.png"><img src="desktop-viewer.png" alt="Womzo desktop viewer showing a configured webcam collection and video player"></a><figcaption>The Womzo desktop viewer. Choose a camera and enjoy the view.</figcaption></figure>
+</section>
+<section>
+<h2>Make it your own</h2>
+<div class="features">
+<div class="feature"><h3>Your own collection</h3><p>Start with an empty directory and add the places, wildlife cameras and live streams that interest you.</p></div>
+<div class="feature"><h3>Easy to manage</h3><p>Add, edit, search and reorder cameras through a simple interface with password-protected administration.</p></div>
+<div class="feature"><h3>Self-hosted by design</h3><p>Run Womzo with Docker. Your collection stays on your server, and viewers need no Womzo account.</p></div>
+</div>
+<div class="screens">
+<figure><a href="admin-manage.png"><img loading="lazy" src="admin-manage.png" alt="Womzo administration interface for managing cameras"></a><figcaption>Manage your webcam collection.</figcaption></figure>
+<figure class="mobile"><a href="mobile-viewer.png"><img loading="lazy" src="mobile-viewer.png" alt="Womzo viewer on a mobile phone"></a><figcaption>Watch from your mobile browser.</figcaption></figure>
+</div>
+<p class="note">Screenshots show a configured demonstration; no streams are supplied with Womzo. The prerecorded Big Buck Bunny example is © 2008 Blender Foundation, licensed under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. All webcam streams belong to their respective owners.</p>
+</section>
+<section class="install">
+<h2>Ready to get started?</h2>
+<p>Womzo supports YouTube, HLS, camera images, IPCamLive, MyEarthCam and external source links. Playback depends on the provider's permissions and embedding restrictions.</p>
+<p>Install on a compatible 64-bit Linux host with Docker and Docker Compose. Follow the installation guide to create your own collection.</p>
+<div class="actions"><a class="button primary" href="https://github.com/biz2108/womzo#installation">Installation guide</a><a class="button" href="https://github.com/biz2108/womzo/releases/latest">Latest release</a></div>
+</section>
+</main>
+<footer><p>A project by <strong>SJB Projects</strong> &middot; Created by SJB with development assistance from ChatGPT.</p><p>Womzo is licensed under <a href="https://github.com/biz2108/womzo/blob/main/LICENSE">AGPL-3.0</a>.</p><p><a href="https://github.com/biz2108/womzo/issues">Feedback &amp; issues</a> &middot; <a href="https://ko-fi.com/sjbprojects">Support on Ko-fi</a></p><p>© 2026 SJB</p></footer>
+</body>
+</html>
